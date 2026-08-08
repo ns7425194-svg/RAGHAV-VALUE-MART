@@ -1,0 +1,2250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Raghav Value Mart - Your one-stop shopping destination for quality products at value prices.">
+
+    <meta name="theme-color" content="#0b1f3a">
+
+    <title>Raghav Value Mart | Shop Everything at Value Prices</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/icons/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+          <link rel="stylesheet" href="assets/css/main.css">
+          <link rel="stylesheet" href="assets/css/responsive.css">
+          <link rel="stylesheet" href="assets/css/shop.css">
+          <link rel="stylesheet" href="assets/css/homepage.css">
+          <link rel="stylesheet" href="assets/css/product.css">
+</head>
+
+<body>
+
+    <!-- =========================================
+         PAGE LOADER
+    ========================================== -->
+
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-content">
+            <div class="loader-logo">RVM</div>
+            <div class="loader-spinner"></div>
+            <p>Loading Value Mart...</p>
+        </div>
+    </div>
+
+
+    <!-- =========================================
+         TOP OFFER BAR
+    ========================================== -->
+
+    <div class="top-bar">
+        <div class="container top-bar-content">
+
+            <p>
+                <i class="fa-solid fa-bolt"></i>
+                Mega Value Week — Up to 50% OFF
+            </p>
+
+            <a href="#offers">
+                Shop Deals
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+    </div>
+
+
+    <!-- =========================================
+         NAVBAR
+    ========================================== -->
+
+    <header class="navbar" id="navbar">
+
+        <div class="container nav-container">
+
+            <!-- Logo -->
+
+            <a href="index.html" class="brand">
+
+                <div class="brand-icon">
+                    <span>R</span>
+                </div>
+
+                <div class="brand-text">
+                    <strong>RAGHAV</strong>
+                    <span>VALUE MART</span>
+                </div>
+
+            </a>
+
+
+            <!-- Desktop Navigation -->
+
+            <nav class="desktop-nav">
+
+                <a href="#home" class="nav-link active">
+                    Home
+                </a>
+
+                <a href="#categories" class="nav-link">
+                    Categories
+                </a>
+
+                <a href="#products" class="nav-link">
+                    Shop
+                </a>
+
+                <a href="#offers" class="nav-link">
+                    Offers
+                </a>
+
+                <a href="#about" class="nav-link">
+                    About
+                </a>
+
+                <a href="#contact" class="nav-link">
+                    Contact
+                </a>
+
+            </nav>
+
+
+            <!-- Nav Actions -->
+
+            <div class="nav-actions">
+
+                <!-- Search -->
+
+                <button class="nav-icon-btn"
+                        id="searchToggle"
+                        aria-label="Search">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                </button>
+
+
+                <!-- Wishlist -->
+
+                <button class="nav-icon-btn wishlist-btn"
+                        id="wishlistBtn"
+                        aria-label="Wishlist">
+
+                    <i class="fa-regular fa-heart"></i>
+
+                    <span class="icon-badge" id="wishlistCount">
+                        0
+                    </span>
+
+                </button>
+
+
+                <!-- Cart -->
+
+                <button class="nav-icon-btn cart-btn"
+                        id="cartToggle"
+                        aria-label="Shopping Cart">
+
+                    <i class="fa-solid fa-bag-shopping"></i>
+
+                    <span class="icon-badge" id="cartCount">
+                        0
+                    </span>
+
+                </button>
+
+
+                <!-- Mobile Menu -->
+
+                <button class="mobile-menu-btn"
+                        id="mobileMenuBtn"
+                        aria-label="Open Menu">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Search Panel -->
+
+        <div class="search-panel" id="searchPanel">
+
+            <div class="container search-container">
+
+                <div class="search-box">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Search products..."
+                        autocomplete="off"
+                    >
+
+                    <button id="closeSearch"
+                            aria-label="Close Search">
+
+                        <i class="fa-solid fa-xmark"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Mobile Navigation -->
+
+        <div class="mobile-nav" id="mobileNav">
+
+            <a href="#home">
+                <i class="fa-solid fa-house"></i>
+                Home
+            </a>
+
+            <a href="#categories">
+                <i class="fa-solid fa-grid-2"></i>
+                Categories
+            </a>
+
+            <a href="#products">
+                <i class="fa-solid fa-bag-shopping"></i>
+                Shop
+            </a>
+
+            <a href="#offers">
+                <i class="fa-solid fa-tags"></i>
+                Offers
+            </a>
+
+            <a href="#about">
+                <i class="fa-solid fa-circle-info"></i>
+                About
+            </a>
+
+            <a href="#contact">
+                <i class="fa-solid fa-phone"></i>
+                Contact
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================
+         MAIN CONTENT
+    ========================================== -->
+
+    <main>
+
+
+        <!-- =====================================
+             HERO SECTION
+        ====================================== -->
+
+        <section class="hero-section" id="home">
+
+            <div class="hero-background-shape shape-one"></div>
+            <div class="hero-background-shape shape-two"></div>
+
+            <div class="container hero-container">
+
+                <!-- Hero Content -->
+
+                <div class="hero-content reveal">
+
+                    <span class="hero-label">
+                        <i class="fa-solid fa-star"></i>
+                        YOUR EVERYDAY VALUE DESTINATION
+                    </span>
+
+                    <h1>
+                        Everything You Need.
+                        <span>All at Value Prices.</span>
+                    </h1>
+
+                    <p>
+                        Discover quality products, exciting offers
+                        and everyday essentials — all under one roof.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#products"
+                           class="btn btn-primary">
+
+                            Shop Now
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                        <a href="#offers"
+                           class="btn btn-outline">
+
+                            View Offers
+                            <i class="fa-solid fa-tags"></i>
+
+                        </a>
+
+                    </div>
+
+
+                    <!-- Hero Trust -->
+
+                    <div class="hero-trust">
+
+                        <div class="trust-item">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            <span>
+                                Quality Products
+                            </span>
+
+                        </div>
+
+                        <div class="trust-item">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            <span>
+                                Great Prices
+                            </span>
+
+                        </div>
+
+                        <div class="trust-item">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            <span>
+                                Easy Shopping
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Hero Visual -->
+
+                <div class="hero-visual reveal">
+
+                    <div class="hero-circle"></div>
+
+                    <div class="floating-card card-top">
+
+                        <i class="fa-solid fa-percent"></i>
+
+                        <div>
+                            <strong>50%</strong>
+                            <span>OFF</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="hero-shopping-bag">
+
+                        <div class="bag-handle"></div>
+
+                        <div class="bag-body">
+
+                            <span class="bag-letter">
+                                R
+                            </span>
+
+                            <span class="bag-text">
+                                VALUE
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="floating-card card-bottom">
+
+                        <i class="fa-solid fa-bolt"></i>
+
+                        <div>
+                            <strong>MEGA</strong>
+                            <span>DEALS</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             CATEGORY SECTION
+        ====================================== -->
+
+        <section class="categories-section section-padding"
+                 id="categories">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <div>
+
+                        <span class="section-label">
+                            EXPLORE
+                        </span>
+
+                        <h2>
+                            Shop By Category
+                        </h2>
+
+                    </div>
+
+                    <p>
+                        Find everything you need,
+                        organized for easy shopping.
+                    </p>
+
+                </div>
+
+
+                <div class="category-grid">
+
+                    <!-- Category 1 -->
+
+                    <a href="#products"
+                       class="category-card reveal"
+                       data-category="grocery">
+
+                        <div class="category-image">
+
+                            <img
+                                src="assets/images/categories/grocery.jpg"
+                                alt="Grocery">
+
+                        </div>
+
+                        <div class="category-info">
+
+                            <h3>Grocery</h3>
+
+                            <span>
+                                Everyday Essentials
+                            </span>
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </div>
+
+                    </a>
+
+
+                    <!-- Category 2 -->
+
+                    <a href="#products"
+                       class="category-card reveal"
+                       data-category="fashion">
+
+                        <div class="category-image">
+
+                            <img
+                                src="assets/images/categories/fashion.jpg"
+                                alt="Fashion">
+
+                        </div>
+
+                        <div class="category-info">
+
+                            <h3>Fashion</h3>
+
+                            <span>
+                                Style For Everyone
+                            </span>
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </div>
+
+                    </a>
+
+
+                    <!-- Category 3 -->
+
+                    <a href="#products"
+                       class="category-card reveal"
+                       data-category="electronics">
+
+                        <div class="category-image">
+
+                            <img
+                                src="assets/images/categories/electronics.jpg"
+                                alt="Electronics">
+
+                        </div>
+
+                        <div class="category-info">
+
+                            <h3>Electronics</h3>
+
+                            <span>
+                                Smart & Modern
+                            </span>
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </div>
+
+                    </a>
+
+
+                    <!-- Category 4 -->
+
+                    <a href="#products"
+                       class="category-card reveal"
+                       data-category="beauty">
+
+                        <div class="category-image">
+
+                            <img
+                                src="assets/images/categories/beauty.jpg"
+                                alt="Beauty">
+
+                        </div>
+
+                        <div class="category-info">
+
+                            <h3>Beauty</h3>
+
+                            <span>
+                                Care & Wellness
+                            </span>
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </div>
+
+                    </a>
+
+
+                    <!-- Category 5 -->
+
+                    <a href="#products"
+                       class="category-card reveal"
+                       data-category="home">
+
+                        <div class="category-image">
+
+                            <img
+                                src="assets/images/categories/home.jpg"
+                                alt="Home & Living">
+
+                        </div>
+
+                        <div class="category-info">
+
+                            <h3>Home & Living</h3>
+
+                            <span>
+                                Make Home Better
+                            </span>
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </div>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             OFFERS BANNER
+        ====================================== -->
+
+        <section class="mega-offer-section"
+                 id="offers">
+
+            <div class="container">
+
+                <div class="mega-offer reveal">
+
+                    <div class="offer-content">
+
+                        <span class="offer-small">
+                            LIMITED TIME OFFER
+                        </span>
+
+                        <h2>
+                            Mega Value Week
+                        </h2>
+
+                        <p>
+                            Save more on your everyday favourites.
+                        </p>
+
+                        <a href="#products"
+                           class="btn btn-light">
+
+                            Shop Deals
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+
+                    <div class="offer-discount">
+
+                        <span>
+                            UP TO
+                        </span>
+
+                        <strong>
+                            50%
+                        </strong>
+
+                        <span>
+                            OFF
+                        </span>
+
+                    </div>
+
+                    <div class="offer-decoration">
+                        <span>₹</span>
+                        <span>₹</span>
+                        <span>₹</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================================
+     RAGHAV VALUE MART
+     PART 3A — PREMIUM HOMEPAGE
+===================================================== -->
+
+<!-- =========================
+     ANNOUNCEMENT BAR
+========================= -->
+
+<div class="announcement-bar">
+
+    <div class="announcement-track">
+
+        <span>
+            🔥 MEGA SALE — UP TO 70% OFF
+        </span>
+
+        <span>
+            🚚 FREE DELIVERY ON ORDERS ABOVE ₹999
+        </span>
+
+        <span>
+            ⚡ LIMITED TIME OFFERS
+        </span>
+
+        <span>
+            💳 SECURE & EASY PAYMENTS
+        </span>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     PREMIUM NAVBAR
+========================= -->
+
+<header class="main-navbar" id="mainNavbar">
+
+    <div class="navbar-container">
+
+        <!-- LOGO -->
+
+        <a
+            href="index.html"
+            class="brand-logo"
+        >
+
+            <span class="brand-icon">
+                R
+            </span>
+
+            <span class="brand-text">
+
+                <strong>
+                    RAGHAV
+                </strong>
+
+                <small>
+                    VALUE MART
+                </small>
+
+            </span>
+
+        </a>
+
+
+        <!-- DESKTOP NAV -->
+
+        <nav class="desktop-nav">
+
+            <a
+                href="#home"
+                class="nav-link active"
+            >
+                Home
+            </a>
+
+            <a
+                href="#productsSection"
+                class="nav-link"
+            >
+                Shop
+            </a>
+
+            <a
+                href="#categories"
+                class="nav-link"
+            >
+                Categories
+            </a>
+
+            <a
+                href="#offers"
+                class="nav-link"
+            >
+                Offers
+            </a>
+
+            <a
+                href="#trending"
+                class="nav-link"
+            >
+                Trending
+            </a>
+
+        </nav>
+
+
+        <!-- NAV ACTIONS -->
+
+        <div class="navbar-actions">
+
+            <button
+                class="nav-icon-btn"
+                id="navSearchBtn"
+                aria-label="Search"
+            >
+
+                <i class="fas fa-search"></i>
+
+            </button>
+
+
+            <button
+                class="nav-icon-btn"
+                id="wishlistNavBtn"
+                aria-label="Wishlist"
+            >
+
+                <i class="far fa-heart"></i>
+
+                <span
+                    class="nav-count"
+                    id="wishlistCount"
+                >
+                    0
+                </span>
+
+            </button>
+
+
+            <button
+                class="nav-icon-btn cart-nav-btn"
+                id="cartNavBtn"
+                aria-label="Cart"
+            >
+
+                <i class="fas fa-shopping-bag"></i>
+
+                <span
+                    class="nav-count"
+                    id="cartCount"
+                >
+                    0
+                </span>
+
+            </button>
+
+
+            <button
+                class="mobile-menu-btn"
+                id="mobileMenuBtn"
+                aria-label="Open menu"
+            >
+
+                <i class="fas fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- MOBILE MENU -->
+
+    <div
+        class="mobile-menu"
+        id="mobileMenu"
+    >
+
+        <a href="#home">
+            Home
+        </a>
+
+        <a href="#productsSection">
+            Shop
+        </a>
+
+        <a href="#categories">
+            Categories
+        </a>
+
+        <a href="#offers">
+            Offers
+        </a>
+
+        <a href="#trending">
+            Trending
+        </a>
+
+        <a href="#footer">
+            Contact
+        </a>
+
+    </div>
+
+</header>
+
+
+<!-- =========================
+     HERO SECTION
+========================= -->
+
+<main>
+
+<section
+    class="premium-hero"
+    id="home"
+>
+
+    <!-- BACKGROUND DECOR -->
+
+    <div class="hero-glow hero-glow-one"></div>
+
+    <div class="hero-glow hero-glow-two"></div>
+
+    <div class="hero-grid"></div>
+
+
+    <div class="hero-container">
+
+        <!-- LEFT -->
+
+        <div class="hero-content">
+
+            <span class="hero-small-title">
+
+                ✨ INDIA'S SMART SHOPPING DESTINATION
+
+            </span>
+
+
+            <h1>
+
+                Everything You Need.
+
+                <span>
+                    All In One Place.
+                </span>
+
+            </h1>
+
+
+            <p>
+
+                Discover fashion, electronics, groceries,
+                beauty, home essentials and more —
+                all at amazing value.
+
+            </p>
+
+
+            <div class="hero-buttons">
+
+                <a
+                    href="#productsSection"
+                    class="hero-primary-btn"
+                >
+
+                    Shop Now
+
+                    <i class="fas fa-arrow-right"></i>
+
+                </a>
+
+
+                <a
+                    href="#offers"
+                    class="hero-secondary-btn"
+                >
+
+                    <i class="fas fa-bolt"></i>
+
+                    View Offers
+
+                </a>
+
+            </div>
+
+
+            <!-- TRUST -->
+
+            <div class="hero-trust">
+
+                <div>
+
+                    <strong>
+                        10K+
+                    </strong>
+
+                    <span>
+                        Products
+                    </span>
+
+                </div>
+
+
+                <div>
+
+                    <strong>
+                        4.8★
+                    </strong>
+
+                    <span>
+                        Customer Rating
+                    </span>
+
+                </div>
+
+
+                <div>
+
+                    <strong>
+                        100%
+                    </strong>
+
+                    <span>
+                        Secure
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT -->
+
+        <div class="hero-visual">
+
+            <div class="hero-orbit orbit-one"></div>
+
+            <div class="hero-orbit orbit-two"></div>
+
+
+            <div class="hero-main-card">
+
+                <span class="hero-card-badge">
+
+                    🔥 HOT DEAL
+
+                </span>
+
+
+                <div class="hero-product-circle">
+
+                    <span>
+                        🛍️
+                    </span>
+
+                </div>
+
+
+                <div class="hero-card-content">
+
+                    <small>
+                        MEGA SHOPPING FEST
+                    </small>
+
+                    <strong>
+                        UP TO 70% OFF
+                    </strong>
+
+                    <span>
+                        Limited Time
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- FLOATING CARD -->
+
+            <div class="floating-offer offer-one">
+
+                <span class="floating-icon">
+                    🚚
+                </span>
+
+                <div>
+
+                    <strong>
+                        Free Delivery
+                    </strong>
+
+                    <small>
+                        On orders ₹999+
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="floating-offer offer-two">
+
+                <span class="floating-icon">
+                    ⚡
+                </span>
+
+                <div>
+
+                    <strong>
+                        Flash Deals
+                    </strong>
+
+                    <small>
+                        Every Day
+                    </small>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CATEGORY SHOWCASE
+========================= -->
+
+<section
+    class="category-showcase"
+    id="categories"
+>
+
+    <div class="section-heading">
+
+        <div>
+
+            <span>
+                SHOP BY CATEGORY
+            </span>
+
+            <h2>
+                Explore Everything
+            </h2>
+
+        </div>
+
+
+        <a
+            href="#productsSection"
+            class="view-all-link"
+        >
+
+            View All
+
+            <i class="fas fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+
+    <div class="category-showcase-grid">
+
+        <button
+            class="category-showcase-card"
+            data-home-category="Fashion"
+        >
+
+            <div class="category-showcase-icon">
+                👕
+            </div>
+
+            <strong>
+                Fashion
+            </strong>
+
+            <span>
+                Style & Trends
+            </span>
+
+        </button>
+
+
+        <button
+            class="category-showcase-card"
+            data-home-category="Electronics"
+        >
+
+            <div class="category-showcase-icon">
+                📱
+            </div>
+
+            <strong>
+                Electronics
+            </strong>
+
+            <span>
+                Smart Technology
+            </span>
+
+        </button>
+
+
+        <button
+            class="category-showcase-card"
+            data-home-category="Home & Kitchen"
+        >
+
+            <div class="category-showcase-icon">
+                🏠
+            </div>
+
+            <strong>
+                Home & Kitchen
+            </strong>
+
+            <span>
+                Make Home Better
+            </span>
+
+        </button>
+
+
+        <button
+            class="category-showcase-card"
+            data-home-category="Beauty"
+        >
+
+            <div class="category-showcase-icon">
+                ✨
+            </div>
+
+            <strong>
+                Beauty
+            </strong>
+
+            <span>
+                Beauty Essentials
+            </span>
+
+        </button>
+
+
+        <button
+            class="category-showcase-card"
+            data-home-category="Grocery"
+        >
+
+            <div class="category-showcase-icon">
+                🛒
+            </div>
+
+            <strong>
+                Grocery
+            </strong>
+
+            <span>
+                Daily Essentials
+            </span>
+
+        </button>
+
+
+        <button
+            class="category-showcase-card"
+            data-home-category="Sports"
+        >
+
+            <div class="category-showcase-icon">
+                🏏
+            </div>
+
+            <strong>
+                Sports
+            </strong>
+
+            <span>
+                Play & Fitness
+            </span>
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     OFFER BANNER
+========================= -->
+
+<section
+    class="mega-offer-section"
+    id="offers"
+>
+
+    <div class="mega-offer-content">
+
+        <div class="offer-text">
+
+            <span class="offer-label">
+
+                ⚡ LIMITED TIME DEAL
+
+            </span>
+
+
+            <h2>
+
+                Mega Shopping Sale
+
+            </h2>
+
+
+            <p>
+
+                Grab your favourite products
+                before the offer ends.
+
+            </p>
+
+
+            <div class="countdown-wrapper">
+
+                <div class="countdown-box">
+
+                    <strong id="offerDays">
+                        02
+                    </strong>
+
+                    <span>
+                        Days
+                    </span>
+
+                </div>
+
+
+                <div class="countdown-box">
+
+                    <strong id="offerHours">
+                        12
+                    </strong>
+
+                    <span>
+                        Hours
+                    </span>
+
+                </div>
+
+
+                <div class="countdown-box">
+
+                    <strong id="offerMinutes">
+                        45
+                    </strong>
+
+                    <span>
+                        Minutes
+                    </span>
+
+                </div>
+
+
+                <div class="countdown-box">
+
+                    <strong id="offerSeconds">
+                        30
+                    </strong>
+
+                    <span>
+                        Seconds
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <a
+                href="#productsSection"
+                class="offer-shop-btn"
+            >
+
+                Shop Deals
+
+                <i class="fas fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+
+        <div class="offer-visual">
+
+            <div class="offer-circle">
+
+                <strong>
+                    70%
+                </strong>
+
+                <span>
+                    OFF
+                </span>
+
+            </div>
+
+
+            <div class="offer-floating-card card-a">
+                🎧
+            </div>
+
+            <div class="offer-floating-card card-b">
+                👟
+            </div>
+
+            <div class="offer-floating-card card-c">
+                📱
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     TRENDING TITLE
+========================= -->
+
+<section
+    class="trending-section"
+    id="trending"
+>
+
+    <div class="section-heading">
+
+        <div>
+
+            <span>
+                WHAT'S TRENDING
+            </span>
+
+            <h2>
+                Customers Love These
+            </h2>
+
+        </div>
+
+
+        <button
+            class="view-all-link"
+            id="trendingViewAll"
+        >
+
+            Explore
+
+            <i class="fas fa-arrow-right"></i>
+
+        </button>
+
+    </div>
+
+    <!-- Trending products can be rendered here -->
+
+    <div
+        class="trending-grid"
+        id="trendingGrid"
+    ></div>
+
+</section>
+
+</main>
+
+        <!-- =====================================
+             PRODUCTS SECTION
+        ====================================== -->
+
+        <section class="products-section section-padding"
+                 id="products">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <div>
+
+                        <span class="section-label">
+                            SHOP NOW
+                        </span>
+
+                        <h2>
+                            Popular Products
+                        </h2>
+
+                    </div>
+
+                    <button class="text-button"
+                            id="viewAllProducts">
+
+                        View All
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+
+                <!-- Product Filters -->
+
+                <div class="product-filters reveal">
+
+                    <button class="filter-btn active"
+                            data-filter="all">
+
+                        All
+
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="grocery">
+
+                        Grocery
+
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="fashion">
+
+                        Fashion
+
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="electronics">
+
+                        Electronics
+
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="beauty">
+
+                        Beauty
+
+                    </button>
+
+                </div>
+
+
+                <!-- Product Grid -->
+
+                <div class="product-grid"
+                     id="productGrid">
+
+                    <!-- Products injected by products.js -->
+
+                </div>
+
+
+                <!-- No Results -->
+
+                <div class="no-products"
+                     id="noProducts">
+
+                    <i class="fa-solid fa-box-open"></i>
+
+                    <h3>
+                        No products found
+                    </h3>
+
+                    <p>
+                        Try another search or category.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             WHY CHOOSE US
+        ====================================== -->
+
+        <section class="why-section section-padding"
+                 id="about">
+
+            <div class="container">
+
+                <div class="section-heading centered reveal">
+
+                    <span class="section-label">
+                        WHY RAGHAV VALUE MART
+                    </span>
+
+                    <h2>
+                        Value You Can Trust
+                    </h2>
+
+                    <p>
+                        We make everyday shopping simple,
+                        affordable and enjoyable.
+                    </p>
+
+                </div>
+
+
+                <div class="benefits-grid">
+
+                    <div class="benefit-card reveal">
+
+                        <div class="benefit-icon">
+                            <i class="fa-solid fa-tags"></i>
+                        </div>
+
+                        <h3>
+                            Best Prices
+                        </h3>
+
+                        <p>
+                            Great value and exciting deals
+                            for everyday shopping.
+                        </p>
+
+                    </div>
+
+
+                    <div class="benefit-card reveal">
+
+                        <div class="benefit-icon">
+                            <i class="fa-solid fa-shield-heart"></i>
+                        </div>
+
+                        <h3>
+                            Quality Products
+                        </h3>
+
+                        <p>
+                            Carefully selected products
+                            you can shop with confidence.
+                        </p>
+
+                    </div>
+
+
+                    <div class="benefit-card reveal">
+
+                        <div class="benefit-icon">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+
+                        <h3>
+                            Easy Shopping
+                        </h3>
+
+                        <p>
+                            A simple shopping experience
+                            from browsing to checkout.
+                        </p>
+
+                    </div>
+
+
+                    <div class="benefit-card reveal">
+
+                        <div class="benefit-icon">
+                            <i class="fa-solid fa-headset"></i>
+                        </div>
+
+                        <h3>
+                            Friendly Service
+                        </h3>
+
+                        <p>
+                            We're here to help whenever
+                            you need us.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             STORE CTA
+        ====================================== -->
+
+        <section class="store-cta section-padding">
+
+            <div class="container">
+
+                <div class="store-cta-box reveal">
+
+                    <div class="store-cta-icon">
+
+                        <i class="fa-solid fa-store"></i>
+
+                    </div>
+
+                    <div class="store-cta-content">
+
+                        <span>
+                            VISIT US
+                        </span>
+
+                        <h2>
+                            Your Favourite Value Store
+                        </h2>
+
+                        <p>
+                            Discover great products,
+                            great prices and great service.
+                        </p>
+
+                    </div>
+
+                    <a href="#contact"
+                       class="btn btn-primary">
+
+                        Contact Store
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             CONTACT SECTION
+        ====================================== -->
+
+        <section class="contact-section section-padding"
+                 id="contact">
+
+            <div class="container">
+
+                <div class="contact-grid">
+
+                    <div class="contact-content reveal">
+
+                        <span class="section-label">
+                            GET IN TOUCH
+                        </span>
+
+                        <h2>
+                            We're Here To Help
+                        </h2>
+
+                        <p>
+                            Have a question about our products,
+                            offers or orders? Get in touch with
+                            Raghav Value Mart.
+                        </p>
+
+
+                        <div class="contact-details">
+
+                            <a href="tel:+919999999999"
+                               class="contact-item">
+
+                                <span class="contact-icon">
+                                    <i class="fa-solid fa-phone"></i>
+                                </span>
+
+                                <div>
+                                    <small>
+                                        CALL US
+                                    </small>
+
+                                    <strong>
+                                        +91 99999 99999
+                                    </strong>
+                                </div>
+
+                            </a>
+
+
+                            <a href="mailto:hello@raghavvaluemart.com"
+                               class="contact-item">
+
+                                <span class="contact-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </span>
+
+                                <div>
+                                    <small>
+                                        EMAIL
+                                    </small>
+
+                                    <strong>
+                                        hello@raghavvaluemart.com
+                                    </strong>
+                                </div>
+
+                            </a>
+
+
+                            <div class="contact-item">
+
+                                <span class="contact-icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </span>
+
+                                <div>
+                                    <small>
+                                        STORE
+                                    </small>
+
+                                    <strong>
+                                        Your City, Rajasthan
+                                    </strong>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Contact Form -->
+
+                    <div class="contact-form-card reveal">
+
+                        <form id="contactForm">
+
+                            <div class="form-group">
+
+                                <label for="name">
+                                    Your Name
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="name"
+                                    name="name"
+                                    placeholder="Enter your name"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="phone">
+                                    Phone Number
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    id="phone"
+                                    name="phone"
+                                    placeholder="Enter phone number"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="message">
+                                    Message
+                                </label>
+
+                                <textarea
+                                    id="message"
+                                    name="message"
+                                    rows="4"
+                                    placeholder="How can we help?"
+                                    required
+                                ></textarea>
+
+                            </div>
+
+
+                            <button type="submit"
+                                    class="btn btn-primary full-width">
+
+                                Send Enquiry
+                                <i class="fa-solid fa-paper-plane"></i>
+
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================================
+         CART DRAWER
+    ========================================== -->
+
+    <aside class="cart-drawer"
+           id="cartDrawer">
+
+        <div class="cart-header">
+
+            <div>
+
+                <span>
+                    YOUR BAG
+                </span>
+
+                <h3>
+                    Shopping Cart
+                </h3>
+
+            </div>
+
+            <button id="closeCart"
+                    aria-label="Close Cart">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+
+        <div class="cart-items"
+             id="cartItems">
+
+            <!-- Cart items injected by cart.js -->
+
+        </div>
+
+
+        <div class="empty-cart"
+             id="emptyCart">
+
+            <i class="fa-solid fa-bag-shopping"></i>
+
+            <h3>
+                Your cart is empty
+            </h3>
+
+            <p>
+                Add something you love.
+            </p>
+
+            <button class="btn btn-primary"
+                    id="startShopping">
+
+                Start Shopping
+
+            </button>
+
+        </div>
+
+
+        <div class="cart-footer"
+             id="cartFooter">
+
+            <div class="cart-subtotal">
+
+                <span>
+                    Subtotal
+                </span>
+
+                <strong id="cartSubtotal">
+                    ₹0
+                </strong>
+
+            </div>
+
+            <p class="cart-note">
+                Taxes and delivery calculated at checkout.
+            </p>
+
+            <a href="checkout.html"
+               class="btn btn-primary full-width"
+               id="checkoutBtn">
+
+                Proceed to Checkout
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- Cart Overlay -->
+
+    <div class="overlay"
+         id="cartOverlay"></div>
+
+
+    <!-- =========================================
+         TOAST NOTIFICATION
+    ========================================== -->
+
+    <div class="toast"
+         id="toast">
+
+        <div class="toast-icon">
+            <i class="fa-solid fa-check"></i>
+        </div>
+
+        <div class="toast-content">
+
+            <strong id="toastTitle">
+                Added to cart
+            </strong>
+
+            <span id="toastMessage">
+                Product added successfully.
+            </span>
+
+        </div>
+
+        <button id="closeToast"
+                aria-label="Close notification">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+    </div>
+
+
+    <!-- =========================================
+         BACK TO TOP
+    ========================================== -->
+
+    <button class="back-to-top"
+            id="backToTop"
+            aria-label="Back to top">
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+
+                <!-- Brand -->
+
+                <div class="footer-brand">
+
+                    <a href="#home"
+                       class="brand footer-logo">
+
+                        <div class="brand-icon">
+                            <span>R</span>
+                        </div>
+
+                        <div class="brand-text">
+
+                            <strong>
+                                RAGHAV
+                            </strong>
+
+                            <span>
+                                VALUE MART
+                            </span>
+
+                        </div>
+
+                    </a>
+
+                    <p>
+                        Everything you need.
+                        All at value prices.
+                    </p>
+
+
+                    <div class="social-links">
+
+                        <a href="#"
+                           aria-label="Instagram">
+
+                            <i class="fa-brands fa-instagram"></i>
+
+                        </a>
+
+                        <a href="#"
+                           aria-label="Facebook">
+
+                            <i class="fa-brands fa-facebook-f"></i>
+
+                        </a>
+
+                        <a href="#"
+                           aria-label="WhatsApp">
+
+                            <i class="fa-brands fa-whatsapp"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Quick Links -->
+
+                <div class="footer-column">
+
+                    <h4>
+                        Quick Links
+                    </h4>
+
+                    <a href="#home">
+                        Home
+                    </a>
+
+                    <a href="#products">
+                        Shop
+                    </a>
+
+                    <a href="#categories">
+                        Categories
+                    </a>
+
+                    <a href="#offers">
+                        Offers
+                    </a>
+
+                </div>
+
+
+                <!-- Customer -->
+
+                <div class="footer-column">
+
+                    <h4>
+                        Customer Care
+                    </h4>
+
+                    <a href="#contact">
+                        Contact Us
+                    </a>
+
+                    <a href="#">
+                        Shipping
+                    </a>
+
+                    <a href="#">
+                        Returns
+                    </a>
+
+                    <a href="#">
+                        FAQs
+                    </a>
+
+                </div>
+
+
+                <!-- Newsletter -->
+
+                <div class="footer-column newsletter">
+
+                    <h4>
+                        Stay Updated
+                    </h4>
+
+                    <p>
+                        Get the latest offers directly
+                        in your inbox.
+                    </p>
+
+                    <form id="newsletterForm">
+
+                        <div class="newsletter-input">
+
+                            <input
+                                type="email"
+                                id="newsletterEmail"
+                                placeholder="Your email"
+                                required
+                            >
+
+                            <button type="submit"
+                                    aria-label="Subscribe">
+
+                                <i class="fa-solid fa-arrow-right"></i>
+
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+
+            <!-- Footer Bottom -->
+
+            <div class="footer-bottom">
+
+                <p>
+                    © <span id="currentYear"></span>
+                    Raghav Value Mart. All rights reserved.
+                </p>
+
+                <p>
+                    Made for better shopping.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <div
+    class="quick-view-modal"
+    id="quickViewModal"
+>
+
+    <div class="quick-view-box">
+
+        <button
+            type="button"
+            class="quick-view-close"
+            data-close-modal
+        >
+
+            <i class="fas fa-xmark"></i>
+
+        </button>
+
+
+        <div
+            id="quickViewContent"
+            class="quick-view-content"
+        ></div>
+
+    </div>
+
+</div>
+
+    </footer>
+
+
+    <!-- =========================================
+         JAVASCRIPT
+    ========================================== -->
+
+    <script src="assets/js/products.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/homepage.js"></script>
+    <script src="assets/js/demo-polish.js"></script>
+
+</body>
+</html>

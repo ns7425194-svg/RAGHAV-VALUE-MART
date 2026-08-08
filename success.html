@@ -1,0 +1,3019 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Order confirmation - Raghav Value Mart"
+    >
+
+    <title>
+        Order Confirmed | Raghav Value Mart
+    </title>
+
+
+    <!-- Google Fonts -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- Font Awesome -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+
+    <!-- Main Styles -->
+
+    <link
+        rel="stylesheet"
+        href="assets/css/main.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="assets/css/responsive.css"
+    >
+
+
+    <style>
+
+        /* =====================================================
+           SUCCESS PAGE
+        ===================================================== */
+
+        :root {
+
+            --success-primary: #0b1f3a;
+
+            --success-accent: #ff7a00;
+
+            --success-green: #16a34a;
+
+            --success-bg: #f6f8fb;
+
+            --success-card: #ffffff;
+
+            --success-border: #e6eaf0;
+
+            --success-text: #172033;
+
+            --success-muted: #697386;
+
+        }
+
+
+        * {
+            box-sizing: border-box;
+        }
+
+
+        body {
+
+            margin: 0;
+
+            background:
+                radial-gradient(
+                    circle at 20% 10%,
+                    rgba(255,122,0,.08),
+                    transparent 30%
+                ),
+
+                radial-gradient(
+                    circle at 90% 20%,
+                    rgba(11,31,58,.08),
+                    transparent 30%
+                ),
+
+                var(--success-bg);
+
+            color:
+                var(--success-text);
+
+            font-family:
+                "Inter",
+                sans-serif;
+
+            min-height: 100vh;
+
+        }
+
+
+        /* =====================================================
+           HEADER
+        ===================================================== */
+
+        .success-header {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #07172d,
+                    #0b1f3a
+                );
+
+            color: white;
+
+            padding:
+                17px 5%;
+
+            box-shadow:
+                0 10px 30px
+                rgba(0,0,0,.12);
+
+        }
+
+
+        .success-header-inner {
+
+            width:
+                min(1200px, 100%);
+
+            margin: auto;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+        }
+
+
+        .success-logo {
+
+            color: white;
+
+            text-decoration: none;
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 12px;
+
+        }
+
+
+        .success-logo-icon {
+
+            width: 44px;
+
+            height: 44px;
+
+            display: grid;
+
+            place-items: center;
+
+            border-radius: 12px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #ff7a00,
+                    #ffac3d
+                );
+
+            box-shadow:
+                0 8px 20px
+                rgba(255,122,0,.25);
+
+        }
+
+
+        .success-logo strong {
+
+            display: block;
+
+            font-family:
+                "Poppins",
+                sans-serif;
+
+            font-size: 18px;
+
+        }
+
+
+        .success-logo span {
+
+            display: block;
+
+            font-size: 11px;
+
+            opacity: .7;
+
+        }
+
+
+        .header-home {
+
+            color: white;
+
+            text-decoration: none;
+
+            font-size: 13px;
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 7px;
+
+            opacity: .9;
+
+            transition: .2s ease;
+
+        }
+
+
+        .header-home:hover {
+
+            opacity: 1;
+
+            color:
+                #ff9b31;
+
+        }
+
+
+        /* =====================================================
+           MAIN WRAPPER
+        ===================================================== */
+
+        .success-container {
+
+            width:
+                min(1050px, 92%);
+
+            margin:
+                45px auto 80px;
+
+        }
+
+
+        /* =====================================================
+           SUCCESS HERO
+        ===================================================== */
+
+        .success-hero {
+
+            text-align: center;
+
+            margin-bottom: 30px;
+
+            animation:
+                successFadeUp .7s ease both;
+
+        }
+
+
+        @keyframes successFadeUp {
+
+            from {
+
+                opacity: 0;
+
+                transform:
+                    translateY(25px);
+
+            }
+
+            to {
+
+                opacity: 1;
+
+                transform:
+                    translateY(0);
+
+            }
+
+        }
+
+
+        .success-icon {
+
+            width: 90px;
+
+            height: 90px;
+
+            margin:
+                0 auto 20px;
+
+            border-radius: 50%;
+
+            display: grid;
+
+            place-items: center;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #16a34a,
+                    #45c96c
+                );
+
+            color: white;
+
+            font-size: 40px;
+
+            box-shadow:
+                0 15px 40px
+                rgba(22,163,74,.25);
+
+            position: relative;
+
+            animation:
+                successPop .65s
+                cubic-bezier(.17,.67,.3,1.4)
+                both;
+
+        }
+
+
+        @keyframes successPop {
+
+            from {
+
+                transform:
+                    scale(.4);
+
+                opacity: 0;
+
+            }
+
+            to {
+
+                transform:
+                    scale(1);
+
+                opacity: 1;
+
+            }
+
+        }
+
+
+        .success-icon::after {
+
+            content: "";
+
+            position: absolute;
+
+            inset: -8px;
+
+            border: 2px solid
+                rgba(22,163,74,.15);
+
+            border-radius: 50%;
+
+            animation:
+                successPulse 1.8s
+                ease-out infinite;
+
+        }
+
+
+        @keyframes successPulse {
+
+            0% {
+
+                transform: scale(.9);
+
+                opacity: 1;
+
+            }
+
+            100% {
+
+                transform: scale(1.25);
+
+                opacity: 0;
+
+            }
+
+        }
+
+
+        .success-hero h1 {
+
+            margin: 0;
+
+            font-family:
+                "Poppins",
+                sans-serif;
+
+            font-size:
+                clamp(28px, 5vw, 44px);
+
+            line-height: 1.1;
+
+        }
+
+
+        .success-hero p {
+
+            max-width: 600px;
+
+            margin:
+                12px auto 0;
+
+            color:
+                var(--success-muted);
+
+            line-height: 1.6;
+
+            font-size: 14px;
+
+        }
+
+
+        /* =====================================================
+           ORDER ID
+        ===================================================== */
+
+        .order-id-card {
+
+            width:
+                min(500px, 100%);
+
+            margin:
+                25px auto 0;
+
+            background: white;
+
+            border:
+                1px solid
+                var(--success-border);
+
+            border-radius: 16px;
+
+            padding: 16px 20px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            gap: 15px;
+
+            box-shadow:
+                0 10px 35px
+                rgba(11,31,58,.06);
+
+        }
+
+
+        .order-id-label {
+
+            color:
+                var(--success-muted);
+
+            font-size: 12px;
+
+        }
+
+
+        .order-id-value {
+
+            font-family:
+                monospace;
+
+            font-size: 15px;
+
+            font-weight: 800;
+
+            color:
+                var(--success-primary);
+
+            margin-top: 3px;
+
+            word-break: break-all;
+
+        }
+
+
+        .copy-order-btn {
+
+            border: 0;
+
+            background:
+                #eef3f8;
+
+            color:
+                var(--success-primary);
+
+            width: 40px;
+
+            height: 40px;
+
+            border-radius: 10px;
+
+            cursor: pointer;
+
+            flex-shrink: 0;
+
+            transition: .2s ease;
+
+        }
+
+
+        .copy-order-btn:hover {
+
+            background:
+                var(--success-primary);
+
+            color: white;
+
+            transform:
+                translateY(-2px);
+
+        }
+
+
+        /* =====================================================
+           GRID
+        ===================================================== */
+
+        .success-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                minmax(0, 1.35fr)
+                minmax(300px, .75fr);
+
+            gap: 24px;
+
+            margin-top: 28px;
+
+        }
+
+
+        /* =====================================================
+           CARDS
+        ===================================================== */
+
+        .success-card {
+
+            background:
+                var(--success-card);
+
+            border:
+                1px solid
+                var(--success-border);
+
+            border-radius: 20px;
+
+            padding: 25px;
+
+            box-shadow:
+                0 12px 40px
+                rgba(11,31,58,.055);
+
+            animation:
+                successFadeUp .7s
+                ease .12s both;
+
+        }
+
+
+        .success-card-title {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 12px;
+
+            margin-bottom: 20px;
+
+        }
+
+
+        .success-card-title-icon {
+
+            width: 42px;
+
+            height: 42px;
+
+            display: grid;
+
+            place-items: center;
+
+            border-radius: 12px;
+
+            background:
+                rgba(255,122,0,.1);
+
+            color:
+                var(--success-accent);
+
+        }
+
+
+        .success-card-title h2 {
+
+            margin: 0;
+
+            font-family:
+                "Poppins",
+                sans-serif;
+
+            font-size: 19px;
+
+        }
+
+
+        .success-card-title p {
+
+            margin: 3px 0 0;
+
+            color:
+                var(--success-muted);
+
+            font-size: 12px;
+
+        }
+
+
+        /* =====================================================
+           PRODUCTS
+        ===================================================== */
+
+        .success-products {
+
+            display: grid;
+
+            gap: 13px;
+
+        }
+
+
+        .success-product {
+
+            display: grid;
+
+            grid-template-columns:
+                70px 1fr auto;
+
+            gap: 14px;
+
+            align-items: center;
+
+            padding-bottom: 14px;
+
+            border-bottom:
+                1px solid #edf0f4;
+
+        }
+
+
+        .success-product:last-child {
+
+            border-bottom: 0;
+
+            padding-bottom: 0;
+
+        }
+
+
+        .success-product-image {
+
+            width: 70px;
+
+            height: 70px;
+
+            border-radius: 12px;
+
+            overflow: hidden;
+
+            background: #f2f4f7;
+
+        }
+
+
+        .success-product-image img {
+
+            width: 100%;
+
+            height: 100%;
+
+            object-fit: cover;
+
+        }
+
+
+        .success-product-info h3 {
+
+            margin: 0;
+
+            font-size: 14px;
+
+            line-height: 1.4;
+
+        }
+
+
+        .success-product-info p {
+
+            margin: 5px 0 0;
+
+            color:
+                var(--success-muted);
+
+            font-size: 12px;
+
+        }
+
+
+        .success-product-price {
+
+            font-weight: 800;
+
+            font-size: 14px;
+
+            white-space: nowrap;
+
+        }
+
+
+        /* =====================================================
+           CUSTOMER DETAILS
+        ===================================================== */
+
+        .customer-details {
+
+            display: grid;
+
+            gap: 12px;
+
+        }
+
+
+        .customer-detail {
+
+            display: flex;
+
+            gap: 12px;
+
+            align-items: flex-start;
+
+        }
+
+
+        .customer-detail-icon {
+
+            width: 34px;
+
+            height: 34px;
+
+            flex-shrink: 0;
+
+            display: grid;
+
+            place-items: center;
+
+            border-radius: 9px;
+
+            background:
+                #f3f6fa;
+
+            color:
+                var(--success-primary);
+
+            font-size: 13px;
+
+        }
+
+
+        .customer-detail strong {
+
+            display: block;
+
+            font-size: 12px;
+
+            color:
+                var(--success-muted);
+
+            font-weight: 500;
+
+        }
+
+
+        .customer-detail span {
+
+            display: block;
+
+            margin-top: 3px;
+
+            font-size: 13px;
+
+            line-height: 1.5;
+
+        }
+
+
+        /* =====================================================
+           PRICE SUMMARY
+        ===================================================== */
+
+        .price-summary {
+
+            display: grid;
+
+            gap: 9px;
+
+        }
+
+
+        .price-row {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            gap: 15px;
+
+            color:
+                var(--success-muted);
+
+            font-size: 13px;
+
+        }
+
+
+        .price-row.discount {
+
+            color:
+                var(--success-green);
+
+        }
+
+
+        .price-divider {
+
+            height: 1px;
+
+            background:
+                var(--success-border);
+
+            margin: 8px 0;
+
+        }
+
+
+        .price-total {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            font-size: 19px;
+
+            font-weight: 800;
+
+            color:
+                var(--success-primary);
+
+        }
+
+
+        .price-total strong {
+
+            color:
+                var(--success-accent);
+
+        }
+
+
+        /* =====================================================
+           PAYMENT BADGE
+        ===================================================== */
+
+        .payment-badge {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 10px;
+
+            padding: 13px;
+
+            margin-top: 20px;
+
+            background:
+                #f4fbf6;
+
+            border:
+                1px solid #d9f0df;
+
+            border-radius: 12px;
+
+        }
+
+
+        .payment-badge i {
+
+            color:
+                var(--success-green);
+
+        }
+
+
+        .payment-badge div {
+
+            font-size: 12px;
+
+        }
+
+
+        .payment-badge strong {
+
+            display: block;
+
+            font-size: 13px;
+
+            color:
+                var(--success-text);
+
+        }
+
+
+        .payment-badge span {
+
+            display: block;
+
+            color:
+                var(--success-muted);
+
+            margin-top: 2px;
+
+        }
+
+
+        /* =====================================================
+           ACTION BUTTONS
+        ===================================================== */
+
+        .success-actions {
+
+            display: grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap: 12px;
+
+            margin-top: 24px;
+
+        }
+
+
+        .success-btn {
+
+            min-height: 50px;
+
+            border-radius: 12px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            gap: 9px;
+
+            text-decoration: none;
+
+            font-size: 13px;
+
+            font-weight: 800;
+
+            cursor: pointer;
+
+            transition:
+                transform .2s ease,
+                box-shadow .2s ease;
+
+        }
+
+
+        .success-btn:hover {
+
+            transform:
+                translateY(-2px);
+
+        }
+
+
+        .btn-shopping {
+
+            background:
+                var(--success-primary);
+
+            color: white;
+
+            box-shadow:
+                0 8px 20px
+                rgba(11,31,58,.15);
+
+        }
+
+
+        .btn-whatsapp {
+
+            border: 0;
+
+            background:
+                #25d366;
+
+            color: white;
+
+            box-shadow:
+                0 8px 20px
+                rgba(37,211,102,.2);
+
+        }
+
+
+        /* =====================================================
+           DELIVERY INFO
+        ===================================================== */
+
+        .delivery-box {
+
+            display: flex;
+
+            gap: 13px;
+
+            padding: 16px;
+
+            border-radius: 14px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #fff8f1,
+                    #fffdf9
+                );
+
+            border:
+                1px solid #ffe2c6;
+
+            margin-top: 18px;
+
+        }
+
+
+        .delivery-box-icon {
+
+            width: 40px;
+
+            height: 40px;
+
+            flex-shrink: 0;
+
+            display: grid;
+
+            place-items: center;
+
+            border-radius: 10px;
+
+            background:
+                rgba(255,122,0,.1);
+
+            color:
+                var(--success-accent);
+
+        }
+
+
+        .delivery-box strong {
+
+            display: block;
+
+            font-size: 13px;
+
+        }
+
+
+        .delivery-box span {
+
+            display: block;
+
+            color:
+                var(--success-muted);
+
+            font-size: 11px;
+
+            line-height: 1.5;
+
+            margin-top: 3px;
+
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        .success-footer {
+
+            text-align: center;
+
+            color:
+                var(--success-muted);
+
+            font-size: 11px;
+
+            padding-bottom: 30px;
+
+        }
+
+
+        .success-footer strong {
+
+            color:
+                var(--success-primary);
+
+        }
+
+
+        /* =====================================================
+           TOAST
+        ===================================================== */
+
+        .success-toast {
+
+            position: fixed;
+
+            right: 22px;
+
+            bottom: 22px;
+
+            z-index: 9999;
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 9px;
+
+            background:
+                var(--success-primary);
+
+            color: white;
+
+            padding:
+                13px 17px;
+
+            border-radius: 12px;
+
+            font-size: 12px;
+
+            box-shadow:
+                0 15px 35px
+                rgba(0,0,0,.2);
+
+            opacity: 0;
+
+            transform:
+                translateY(20px);
+
+            pointer-events: none;
+
+            transition: .3s ease;
+
+        }
+
+
+        .success-toast.active {
+
+            opacity: 1;
+
+            transform:
+                translateY(0);
+
+        }
+
+
+        /* =====================================================
+           MOBILE
+        ===================================================== */
+
+        @media (max-width: 850px) {
+
+            .success-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+        }
+
+
+        @media (max-width: 600px) {
+
+            .success-header {
+
+                padding:
+                    14px 4%;
+
+            }
+
+
+            .success-logo strong {
+
+                font-size: 15px;
+
+            }
+
+
+            .success-logo span {
+
+                display: none;
+
+            }
+
+
+            .header-home span {
+
+                display: none;
+
+            }
+
+
+            .success-container {
+
+                width: 94%;
+
+                margin-top: 30px;
+
+            }
+
+
+            .success-icon {
+
+                width: 75px;
+
+                height: 75px;
+
+                font-size: 32px;
+
+            }
+
+
+            .order-id-card {
+
+                padding: 14px;
+
+            }
+
+
+            .success-card {
+
+                padding: 19px;
+
+                border-radius: 16px;
+
+            }
+
+
+            .success-product {
+
+                grid-template-columns:
+                    58px 1fr;
+
+            }
+
+
+            .success-product-image {
+
+                width: 58px;
+
+                height: 58px;
+
+            }
+
+
+            .success-product-price {
+
+                grid-column: 2;
+
+                margin-top: -8px;
+
+            }
+
+
+            .success-actions {
+
+                grid-template-columns: 1fr;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         HEADER
+    ===================================================== -->
+
+    <header class="success-header">
+
+        <div class="success-header-inner">
+
+
+            <a
+                href="index.html"
+                class="success-logo"
+            >
+
+                <div class="success-logo-icon">
+
+                    <i class="fas fa-store"></i>
+
+                </div>
+
+
+                <div>
+
+                    <strong>
+                        Raghav Value Mart
+                    </strong>
+
+                    <span>
+                        Smart Shopping. Better Value.
+                    </span>
+
+                </div>
+
+            </a>
+
+
+            <a
+                href="index.html"
+                class="header-home"
+            >
+
+                <i class="fas fa-house"></i>
+
+                <span>
+                    Home
+                </span>
+
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         MAIN
+    ===================================================== -->
+
+    <main class="success-container">
+
+
+        <!-- SUCCESS HERO -->
+
+        <section class="success-hero">
+
+            <div class="success-icon">
+
+                <i class="fas fa-check"></i>
+
+            </div>
+
+
+            <h1>
+                Order Confirmed! 🎉
+            </h1>
+
+
+            <p id="successMessage">
+
+                Thank you for shopping with
+                Raghav Value Mart.
+                Your order has been received successfully.
+
+            </p>
+
+
+            <!-- ORDER ID -->
+
+            <div class="order-id-card">
+
+                <div>
+
+                    <div class="order-id-label">
+
+                        ORDER ID
+
+                    </div>
+
+                    <div
+                        class="order-id-value"
+                        id="successOrderId"
+                    >
+
+                        RVM-XXXXXXXX
+
+                    </div>
+
+                </div>
+
+
+                <button
+                    class="copy-order-btn"
+                    id="copyOrderId"
+                    title="Copy Order ID"
+                >
+
+                    <i class="fas fa-copy"></i>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             CONTENT GRID
+        ================================================= -->
+
+        <div class="success-grid">
+
+
+            <!-- =============================================
+                 LEFT
+            ============================================== -->
+
+            <section>
+
+
+                <!-- PRODUCTS -->
+
+                <div class="success-card">
+
+                    <div class="success-card-title">
+
+                        <div
+                            class="success-card-title-icon"
+                        >
+
+                            <i class="fas fa-bag-shopping"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <h2>
+                                Your Products
+                            </h2>
+
+                            <p>
+                                Items included in this order
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        class="success-products"
+                        id="successProducts"
+                    >
+
+                        <!-- JS -->
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- CUSTOMER -->
+
+                <div class="success-card">
+
+                    <div class="success-card-title">
+
+                        <div
+                            class="success-card-title-icon"
+                        >
+
+                            <i class="fas fa-location-dot"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <h2>
+                                Delivery Details
+                            </h2>
+
+                            <p>
+                                Your order will be delivered here
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        class="customer-details"
+                        id="customerDetails"
+                    >
+
+                        <!-- JS -->
+
+                    </div>
+
+
+                    <div class="delivery-box">
+
+                        <div
+                            class="delivery-box-icon"
+                        >
+
+                            <i class="fas fa-truck-fast"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <strong>
+                                Delivery Information
+                            </strong>
+
+                            <span>
+                                Our team will contact you
+                                regarding your order and
+                                delivery.
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =============================================
+                 RIGHT
+            ============================================== -->
+
+            <aside>
+
+
+                <!-- ORDER SUMMARY -->
+
+                <div class="success-card">
+
+                    <div class="success-card-title">
+
+                        <div
+                            class="success-card-title-icon"
+                        >
+
+                            <i class="fas fa-receipt"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <h2>
+                                Order Summary
+                            </h2>
+
+                            <p>
+                                Final payment details
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="price-summary">
+
+
+                        <div class="price-row">
+
+                            <span>
+                                Subtotal
+                            </span>
+
+                            <strong
+                                id="successSubtotal"
+                            >
+                                ₹0
+                            </strong>
+
+                        </div>
+
+
+                        <div class="price-row">
+
+                            <span>
+                                Delivery
+                            </span>
+
+                            <strong
+                                id="successDelivery"
+                            >
+                                FREE
+                            </strong>
+
+                        </div>
+
+
+                        <div
+                            class="price-row discount"
+                            id="successDiscountRow"
+                            style="display:none;"
+                        >
+
+                            <span>
+                                Discount
+                            </span>
+
+                            <strong
+                                id="successDiscount"
+                            >
+                                -₹0
+                            </strong>
+
+                        </div>
+
+
+                        <div class="price-divider"></div>
+
+
+                        <div class="price-total">
+
+                            <span>
+                                Total Paid
+                            </span>
+
+                            <strong
+                                id="successTotal"
+                            >
+                                ₹0
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PAYMENT -->
+
+                    <div class="payment-badge">
+
+                        <i
+                            class="fas fa-circle-check"
+                        ></i>
+
+
+                        <div>
+
+                            <strong
+                                id="successPayment"
+                            >
+                                Cash on Delivery
+                            </strong>
+
+                            <span>
+                                Selected payment method
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ACTIONS -->
+
+                    <div class="success-actions">
+
+                        <a
+                            href="index.html"
+                            class="success-btn btn-shopping"
+                        >
+
+                            <i class="fas fa-arrow-left"></i>
+
+                            Continue Shopping
+
+                        </a>
+
+
+                        <button
+                            type="button"
+                            class="success-btn btn-whatsapp"
+                            id="whatsappOrder"
+                        >
+
+                            <i class="fab fa-whatsapp"></i>
+
+                            WhatsApp Order
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- SUPPORT -->
+
+                <div class="success-card">
+
+                    <div class="success-card-title">
+
+                        <div
+                            class="success-card-title-icon"
+                        >
+
+                            <i class="fas fa-headset"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <h2>
+                                Need Help?
+                            </h2>
+
+                            <p>
+                                We're here to help
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <p
+                        style="
+                            color:#697386;
+                            font-size:13px;
+                            line-height:1.6;
+                            margin:0;
+                        "
+                    >
+
+                        Keep your Order ID handy
+                        when contacting Raghav Value Mart
+                        regarding your order.
+
+                    </p>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+
+
+        <!-- FOOTER -->
+
+        <footer class="success-footer">
+
+            © 2026
+            <strong>
+                Raghav Value Mart
+            </strong>
+
+            · Smart Shopping. Better Value.
+
+        </footer>
+
+    </main>
+
+
+
+    <!-- TOAST -->
+
+    <div
+        class="success-toast"
+        id="successToast"
+    >
+
+        <i class="fas fa-circle-check"></i>
+
+        <span>
+            Copied successfully
+        </span>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         SUCCESS JAVASCRIPT
+    ===================================================== -->
+
+    <script>
+
+        "use strict";
+
+
+        /* =================================================
+           CONFIG
+        ================================================= */
+
+        const SUCCESS_CONFIG = {
+
+            storeName:
+                "Raghav Value Mart",
+
+            whatsappNumber:
+                "91XXXXXXXXXX"
+
+        };
+
+
+        /* =================================================
+           GET ORDER
+        ================================================= */
+
+        let order = null;
+
+
+        try {
+
+            const savedOrder =
+                localStorage.getItem(
+                    "rvm_last_order"
+                );
+
+
+            if (savedOrder) {
+
+                order =
+                    JSON.parse(
+                        savedOrder
+                    );
+
+            }
+
+
+            if (!order) {
+
+                const pendingOrder =
+                    localStorage.getItem(
+                        "rvm_pending_order"
+                    );
+
+
+                if (pendingOrder) {
+
+                    order =
+                        JSON.parse(
+                            pendingOrder
+                        );
+
+                }
+
+            }
+
+        } catch (error) {
+
+            console.error(
+                "Order loading error:",
+                error
+            );
+
+        }
+
+
+        /* =================================================
+           ELEMENTS
+        ================================================= */
+
+        const successOrderId =
+            document.querySelector(
+                "#successOrderId"
+            );
+
+
+        const successProducts =
+            document.querySelector(
+                "#successProducts"
+            );
+
+
+        const customerDetails =
+            document.querySelector(
+                "#customerDetails"
+            );
+
+
+        const successSubtotal =
+            document.querySelector(
+                "#successSubtotal"
+            );
+
+
+        const successDelivery =
+            document.querySelector(
+                "#successDelivery"
+            );
+
+
+        const successDiscount =
+            document.querySelector(
+                "#successDiscount"
+            );
+
+
+        const successDiscountRow =
+            document.querySelector(
+                "#successDiscountRow"
+            );
+
+
+        const successTotal =
+            document.querySelector(
+                "#successTotal"
+            );
+
+
+        const successPayment =
+            document.querySelector(
+                "#successPayment"
+            );
+
+
+        /* =================================================
+           MONEY
+        ================================================= */
+
+        function formatMoney(
+            amount
+        ) {
+
+            return new Intl.NumberFormat(
+                "en-IN",
+                {
+
+                    style: "currency",
+
+                    currency: "INR",
+
+                    maximumFractionDigits: 0
+
+                }
+            ).format(
+                Number(amount) || 0
+            );
+
+        }
+
+
+        /* =================================================
+           ESCAPE HTML
+        ================================================= */
+
+        function escapeHTML(
+            value
+        ) {
+
+            return String(
+                value ?? ""
+            )
+            .replace(
+                /&/g,
+                "&amp;"
+            )
+            .replace(
+                /</g,
+                "&lt;"
+            )
+            .replace(
+                />/g,
+                "&gt;"
+            )
+            .replace(
+                /"/g,
+                "&quot;"
+            )
+            .replace(
+                /'/g,
+                "&#039;"
+            );
+
+        }
+
+
+        /* =================================================
+           GENERATE FALLBACK ORDER ID
+        ================================================= */
+
+        function generateFallbackOrderId() {
+
+            const now =
+                new Date();
+
+
+            const date =
+                now.toISOString()
+                    .slice(
+                        0,
+                        10
+                    )
+                    .replace(
+                        /-/g,
+                        ""
+                    );
+
+
+            const random =
+                Math.floor(
+                    1000 +
+                    Math.random() *
+                    9000
+                );
+
+
+            return `RVM-${date}-${random}`;
+
+        }
+
+
+        /* =================================================
+           CREATE DEMO ORDER
+        ================================================= */
+
+        function createDemoOrder() {
+
+            const cart =
+                JSON.parse(
+                    localStorage.getItem(
+                        "rvm_cart"
+                    )
+                ) || [];
+
+
+            const subtotal =
+                cart.reduce(
+                    (
+                        total,
+                        item
+                    ) => {
+
+                        return total +
+                            Number(
+                                item.price || 0
+                            ) *
+                            Number(
+                                item.quantity || 1
+                            );
+
+                    },
+                    0
+                );
+
+
+            return {
+
+                orderId:
+                    generateFallbackOrderId(),
+
+                customer: {
+
+                    name:
+                        "Raghav Value Mart Customer",
+
+                    phone:
+                        "",
+
+                    email:
+                        "",
+
+                    address:
+                        "Delivery address will be confirmed.",
+
+                    city:
+                        "",
+
+                    pincode:
+                        "",
+
+                    note:
+                        ""
+
+                },
+
+                payment:
+                    "Cash on Delivery",
+
+                items:
+                    cart,
+
+                subtotal:
+                    subtotal,
+
+                delivery:
+                    subtotal >= 499
+                        ? 0
+                        : subtotal > 0
+                            ? 40
+                            : 0,
+
+                discount:
+                    0,
+
+                total:
+                    subtotal >= 499
+                        ? subtotal
+                        : subtotal > 0
+                            ? subtotal + 40
+                            : 0
+
+            };
+
+        }
+
+
+        /* =================================================
+           EMPTY ORDER HANDLER
+        ================================================= */
+
+        function handleMissingOrder() {
+
+            /*
+             * Instead of showing a broken page,
+             * create a safe demo state.
+             */
+
+            if (!order) {
+
+                order =
+                    createDemoOrder();
+
+            }
+
+
+            if (
+                !order.orderId
+            ) {
+
+                order.orderId =
+                    generateFallbackOrderId();
+
+            }
+
+
+            if (
+                !Array.isArray(
+                    order.items
+                )
+            ) {
+
+                order.items = [];
+
+            }
+
+        }
+
+
+        /* =================================================
+           RENDER ORDER ID
+        ================================================= */
+
+        function renderOrderId() {
+
+            successOrderId.textContent =
+                order.orderId;
+
+        }
+
+
+        /* =================================================
+           RENDER PRODUCTS
+        ================================================= */
+
+        function renderProducts() {
+
+            if (
+                !order.items.length
+            ) {
+
+                successProducts.innerHTML = `
+
+                    <div
+                        style="
+                            text-align:center;
+                            padding:20px;
+                            color:#697386;
+                            font-size:13px;
+                        "
+                    >
+
+                        No product information available.
+
+                    </div>
+
+                `;
+
+                return;
+
+            }
+
+
+            successProducts.innerHTML =
+                order.items
+                    .map(
+                        item => {
+
+                            const quantity =
+                                Number(
+                                    item.quantity || 1
+                                );
+
+
+                            const price =
+                                Number(
+                                    item.price || 0
+                                );
+
+
+                            const total =
+                                quantity *
+                                price;
+
+
+                            return `
+
+                                <div
+                                    class="success-product"
+                                >
+
+                                    <div
+                                        class="success-product-image"
+                                    >
+
+                                        <img
+                                            src="${escapeHTML(
+                                                item.image ||
+                                                ""
+                                            )}"
+                                            alt="${escapeHTML(
+                                                item.name ||
+                                                "Product"
+                                            )}"
+                                            loading="lazy"
+                                        >
+
+                                    </div>
+
+
+                                    <div
+                                        class="success-product-info"
+                                    >
+
+                                        <h3>
+                                            ${escapeHTML(
+                                                item.name ||
+                                                "Product"
+                                            )}
+                                        </h3>
+
+                                        <p>
+                                            Quantity:
+                                            ${quantity}
+                                            ×
+                                            ${formatMoney(
+                                                price
+                                            )}
+                                        </p>
+
+                                    </div>
+
+
+                                    <strong
+                                        class="success-product-price"
+                                    >
+
+                                        ${formatMoney(
+                                            total
+                                        )}
+
+                                    </strong>
+
+                                </div>
+
+                            `;
+
+                        }
+                    )
+                    .join("");
+
+        }
+
+
+        /* =================================================
+           RENDER CUSTOMER
+        ================================================= */
+
+        function renderCustomer() {
+
+            const customer =
+                order.customer ||
+                {};
+
+
+            customerDetails.innerHTML = `
+
+                <div class="customer-detail">
+
+                    <div
+                        class="customer-detail-icon"
+                    >
+
+                        <i class="fas fa-user"></i>
+
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Customer
+                        </strong>
+
+                        <span>
+                            ${escapeHTML(
+                                customer.name ||
+                                "Customer"
+                            )}
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                ${
+                    customer.phone
+                        ? `
+
+                            <div class="customer-detail">
+
+                                <div
+                                    class="customer-detail-icon"
+                                >
+
+                                    <i class="fas fa-phone"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Mobile
+                                    </strong>
+
+                                    <span>
+                                        ${escapeHTML(
+                                            customer.phone
+                                        )}
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                        `
+                        : ""
+                }
+
+
+                <div class="customer-detail">
+
+                    <div
+                        class="customer-detail-icon"
+                    >
+
+                        <i class="fas fa-location-dot"></i>
+
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Delivery Address
+                        </strong>
+
+                        <span>
+
+                            ${escapeHTML(
+                                customer.address ||
+                                "Address not provided"
+                            )}
+
+                            ${
+                                customer.city
+                                    ? `, ${escapeHTML(
+                                        customer.city
+                                    )}`
+                                    : ""
+                            }
+
+                            ${
+                                customer.pincode
+                                    ? ` - ${escapeHTML(
+                                        customer.pincode
+                                    )}`
+                                    : ""
+                            }
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                ${
+                    customer.email
+                        ? `
+
+                            <div class="customer-detail">
+
+                                <div
+                                    class="customer-detail-icon"
+                                >
+
+                                    <i class="fas fa-envelope"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Email
+                                    </strong>
+
+                                    <span>
+                                        ${escapeHTML(
+                                            customer.email
+                                        )}
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                        `
+                        : ""
+                }
+
+            `;
+
+        }
+
+
+        /* =================================================
+           RENDER SUMMARY
+        ================================================= */
+
+        function renderSummary() {
+
+            const subtotal =
+                Number(
+                    order.subtotal || 0
+                );
+
+
+            const delivery =
+                Number(
+                    order.delivery || 0
+                );
+
+
+            const discount =
+                Number(
+                    order.discount || 0
+                );
+
+
+            const total =
+                Number(
+                    order.total ??
+                    subtotal +
+                    delivery -
+                    discount
+                );
+
+
+            successSubtotal.textContent =
+                formatMoney(
+                    subtotal
+                );
+
+
+            successDelivery.textContent =
+                delivery === 0
+                    ? "FREE"
+                    : formatMoney(
+                        delivery
+                    );
+
+
+            successTotal.textContent =
+                formatMoney(
+                    total
+                );
+
+
+            if (
+                discount > 0
+            ) {
+
+                successDiscountRow
+                    .style.display =
+                    "flex";
+
+                successDiscount.textContent =
+                    `-${formatMoney(
+                        discount
+                    )}`;
+
+            } else {
+
+                successDiscountRow
+                    .style.display =
+                    "none";
+
+            }
+
+
+            successPayment.textContent =
+                order.payment ||
+                "Cash on Delivery";
+
+        }
+
+
+        /* =================================================
+           SUCCESS MESSAGE
+        ================================================= */
+
+        function renderSuccessMessage() {
+
+            const message =
+                document.querySelector(
+                    "#successMessage"
+                );
+
+
+            const name =
+                order.customer?.name;
+
+
+            if (
+                name &&
+                name !==
+                    "Raghav Value Mart Customer"
+            ) {
+
+                message.textContent =
+                    `Thank you, ${name}! Your order has been received successfully. We appreciate your shopping with Raghav Value Mart.`;
+
+            }
+
+        }
+
+
+        /* =================================================
+           COPY ORDER ID
+        ================================================= */
+
+        function copyOrderId() {
+
+            const id =
+                order.orderId;
+
+
+            if (
+                navigator.clipboard
+            ) {
+
+                navigator.clipboard
+                    .writeText(id)
+                    .then(
+                        () => {
+
+                            showToast(
+                                "Order ID copied!"
+                            );
+
+                        }
+                    )
+                    .catch(
+                        () => {
+
+                            fallbackCopy(
+                                id
+                            );
+
+                        }
+                    );
+
+            } else {
+
+                fallbackCopy(
+                    id
+                );
+
+            }
+
+        }
+
+
+        /* =================================================
+           FALLBACK COPY
+        ================================================= */
+
+        function fallbackCopy(
+            text
+        ) {
+
+            const textarea =
+                document.createElement(
+                    "textarea"
+                );
+
+
+            textarea.value =
+                text;
+
+
+            document.body.appendChild(
+                textarea
+            );
+
+
+            textarea.select();
+
+
+            try {
+
+                document.execCommand(
+                    "copy"
+                );
+
+
+                showToast(
+                    "Order ID copied!"
+                );
+
+            } catch {
+
+                showToast(
+                    "Copy failed."
+                );
+
+            }
+
+
+            textarea.remove();
+
+        }
+
+
+        /* =================================================
+           WHATSAPP MESSAGE
+        ================================================= */
+
+        function createWhatsAppMessage() {
+
+            let message =
+                `*Raghav Value Mart*%0A`;
+
+            message +=
+                `━━━━━━━━━━━━━━━━%0A`;
+
+            message +=
+                `🛍️ *ORDER CONFIRMATION*%0A`;
+
+            message +=
+                `Order ID: *${order.orderId}*%0A%0A`;
+
+
+            message +=
+                `👤 Customer: ${order.customer?.name || ""}%0A`;
+
+
+            if (
+                order.customer?.phone
+            ) {
+
+                message +=
+                    `📱 Phone: ${order.customer.phone}%0A`;
+
+            }
+
+
+            message += `%0A`;
+
+            message +=
+                `🛒 *PRODUCTS*%0A`;
+
+
+            order.items.forEach(
+                (
+                    item,
+                    index
+                ) => {
+
+                    const quantity =
+                        Number(
+                            item.quantity || 1
+                        );
+
+
+                    const price =
+                        Number(
+                            item.price || 0
+                        );
+
+
+                    message +=
+                        `${index + 1}. ${item.name}%0A`;
+
+                    message +=
+                        `Qty: ${quantity} × ${formatMoney(
+                            price
+                        )}%0A`;
+
+                }
+            );
+
+
+            message += `%0A`;
+
+            message +=
+                `Subtotal: ${formatMoney(
+                    order.subtotal
+                )}%0A`;
+
+            message +=
+                `Delivery: ${
+                    Number(order.delivery || 0) === 0
+                        ? "FREE"
+                        : formatMoney(
+                            order.delivery
+                        )
+                }%0A`;
+
+
+            if (
+                Number(
+                    order.discount || 0
+                ) > 0
+            ) {
+
+                message +=
+                    `Discount: -${formatMoney(
+                        order.discount
+                    )}%0A`;
+
+            }
+
+
+            message +=
+                `*Total: ${formatMoney(
+                    order.total
+                )}*%0A`;
+
+
+            message += `%0A`;
+
+            message +=
+                `Payment: ${
+                    order.payment ||
+                    "Cash on Delivery"
+                }%0A`;
+
+
+            message += `%0A`;
+
+            message +=
+                `Thank you! 🙏`;
+
+
+            return message;
+
+        }
+
+
+        /* =================================================
+           WHATSAPP ORDER
+        ================================================= */
+
+        function openWhatsAppOrder() {
+
+            const number =
+                SUCCESS_CONFIG
+                    .whatsappNumber
+                    .replace(
+                        /\D/g,
+                        ""
+                    );
+
+
+            if (
+                number ===
+                    "91XXXXXXXXXX" ||
+                number.length < 10
+            ) {
+
+                showToast(
+                    "Add your WhatsApp number in success.html."
+                );
+
+                return;
+
+            }
+
+
+            const message =
+                createWhatsAppMessage();
+
+
+            const url =
+                `https://wa.me/${number}?text=${message}`;
+
+
+            window.open(
+                url,
+                "_blank",
+                "noopener,noreferrer"
+            );
+
+        }
+
+
+        /* =================================================
+           TOAST
+        ================================================= */
+
+        function showToast(
+            message
+        ) {
+
+            const toast =
+                document.querySelector(
+                    "#successToast"
+                );
+
+
+            toast.querySelector(
+                "span"
+            ).textContent =
+                message;
+
+
+            toast.classList.add(
+                "active"
+            );
+
+
+            clearTimeout(
+                window.successToastTimer
+            );
+
+
+            window.successToastTimer =
+                setTimeout(
+                    () => {
+
+                        toast.classList.remove(
+                            "active"
+                        );
+
+                    },
+                    2500
+                );
+
+        }
+
+
+        /* =================================================
+           EVENT LISTENERS
+        ================================================= */
+
+        document
+            .querySelector(
+                "#copyOrderId"
+            )
+            .addEventListener(
+                "click",
+                copyOrderId
+            );
+
+
+        document
+            .querySelector(
+                "#whatsappOrder"
+            )
+            .addEventListener(
+                "click",
+                openWhatsAppOrder
+            );
+
+
+        /* =================================================
+           INITIALIZE
+        ================================================= */
+
+        handleMissingOrder();
+
+        renderOrderId();
+
+        renderProducts();
+
+        renderCustomer();
+
+        renderSummary();
+
+        renderSuccessMessage();
+
+
+        /*
+         * Mark order as viewed.
+         */
+
+        sessionStorage.setItem(
+            "rvm_success_viewed",
+            "true"
+        );
+
+
+        console.log(
+            "%c RVM ORDER SUCCESS PAGE READY ",
+            "background:#16a34a;color:white;font-weight:bold;padding:8px 12px;border-radius:5px;"
+        );
+
+    </script>
+
+</body>
+
+</html>

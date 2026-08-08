@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Shop premium products at Raghav Value Mart."
+    >
+
+    <title>
+        Product | Raghav Value Mart
+    </title>
+
+
+    <!-- FONT AWESOME -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+
+    <!-- WEBSITE CSS -->
+
+    <link
+        rel="stylesheet"
+        href="assets/css/main.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="assets/css/responsive.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="assets/css/shop.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="assets/css/product.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     TOP BAR
+===================================================== -->
+
+<div class="announcement-bar">
+
+    <div class="announcement-track">
+
+        <span>
+            🔥 MEGA SALE — UP TO 70% OFF
+        </span>
+
+        <span>
+            🚚 FREE DELIVERY ON ORDERS ABOVE ₹999
+        </span>
+
+        <span>
+            ⚡ LIMITED TIME OFFERS
+        </span>
+
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<header
+    class="main-navbar"
+    id="mainNavbar"
+>
+
+    <div class="navbar-container">
+
+
+        <!-- LOGO -->
+
+        <a
+            href="index.html"
+            class="brand-logo"
+        >
+
+            <span class="brand-icon">
+                R
+            </span>
+
+            <span class="brand-text">
+
+                <strong>
+                    RAGHAV
+                </strong>
+
+                <small>
+                    VALUE MART
+                </small>
+
+            </span>
+
+        </a>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="desktop-nav">
+
+            <a
+                href="index.html"
+                class="nav-link"
+            >
+                Home
+            </a>
+
+            <a
+                href="index.html#productsSection"
+                class="nav-link active"
+            >
+                Shop
+            </a>
+
+            <a
+                href="index.html#categories"
+                class="nav-link"
+            >
+                Categories
+            </a>
+
+            <a
+                href="index.html#offers"
+                class="nav-link"
+            >
+                Offers
+            </a>
+
+        </nav>
+
+
+        <!-- ACTIONS -->
+
+        <div class="navbar-actions">
+
+            <button
+                class="nav-icon-btn"
+                id="productSearchBtn"
+                aria-label="Search"
+            >
+
+                <i class="fas fa-search"></i>
+
+            </button>
+
+
+            <button
+                class="nav-icon-btn"
+                id="productWishlistBtn"
+                aria-label="Wishlist"
+            >
+
+                <i class="far fa-heart"></i>
+
+                <span
+                    class="nav-count"
+                    id="wishlistCount"
+                >
+                    0
+                </span>
+
+            </button>
+
+
+            <button
+                class="nav-icon-btn"
+                id="productCartBtn"
+                aria-label="Cart"
+            >
+
+                <i class="fas fa-shopping-bag"></i>
+
+                <span
+                    class="nav-count"
+                    id="cartCount"
+                >
+                    0
+                </span>
+
+            </button>
+
+
+            <button
+                class="mobile-menu-btn"
+                id="mobileMenuBtn"
+                aria-label="Menu"
+            >
+
+                <i class="fas fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- MOBILE MENU -->
+
+    <div
+        class="mobile-menu"
+        id="mobileMenu"
+    >
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="index.html#productsSection">
+            Shop
+        </a>
+
+        <a href="index.html#categories">
+            Categories
+        </a>
+
+        <a href="index.html#offers">
+            Offers
+        </a>
+
+    </div>
+
+</header>
+
+
+<!-- =====================================================
+     BREADCRUMB
+===================================================== -->
+
+<div class="product-breadcrumb">
+
+    <a href="index.html">
+        Home
+    </a>
+
+    <i class="fas fa-chevron-right"></i>
+
+    <a href="index.html#productsSection">
+        Shop
+    </a>
+
+    <i class="fas fa-chevron-right"></i>
+
+    <span id="breadcrumbProduct">
+        Product
+    </span>
+
+</div>
+
+
+<!-- =====================================================
+     PRODUCT DETAIL
+===================================================== -->
+
+<main>
+
+<section class="product-detail-section">
+
+    <div
+        class="product-detail-container"
+        id="productDetail"
+    >
+
+
+        <!-- =================================================
+             IMAGE AREA
+        ================================================== -->
+
+        <div class="product-gallery">
+
+
+            <div
+                class="product-main-image"
+                id="productMainImage"
+            >
+
+                <span
+                    class="detail-badge"
+                    id="productBadge"
+                >
+                    SALE
+                </span>
+
+
+                <button
+                    class="detail-wishlist"
+                    id="detailWishlist"
+                    aria-label="Add to wishlist"
+                >
+
+                    <i class="far fa-heart"></i>
+
+                </button>
+
+
+                <img
+                    id="mainProductImage"
+                    src=""
+                    alt="Product"
+                >
+
+            </div>
+
+
+            <!-- THUMBNAILS -->
+
+            <div
+                class="product-thumbnails"
+                id="productThumbnails"
+            ></div>
+
+        </div>
+
+
+        <!-- =================================================
+             PRODUCT INFORMATION
+        ================================================== -->
+
+        <div class="product-information">
+
+
+            <div
+                class="detail-category"
+                id="detailCategory"
+            >
+                CATEGORY
+            </div>
+
+
+            <h1
+                id="detailTitle"
+            >
+                Product Name
+            </h1>
+
+
+            <!-- RATING -->
+
+            <div class="detail-rating">
+
+                <div class="detail-stars">
+
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+
+                </div>
+
+                <strong id="detailRating">
+                    4.8
+                </strong>
+
+                <span id="detailReviews">
+                    120 Reviews
+                </span>
+
+            </div>
+
+
+            <!-- PRICE -->
+
+            <div class="detail-price-area">
+
+                <strong
+                    id="detailPrice"
+                    class="detail-price"
+                >
+                    ₹999
+                </strong>
+
+                <del
+                    id="detailOldPrice"
+                >
+                    ₹1,499
+                </del>
+
+                <span
+                    id="detailDiscount"
+                    class="detail-discount"
+                >
+                    30% OFF
+                </span>
+
+            </div>
+
+
+            <!-- DESCRIPTION -->
+
+            <p
+                class="detail-description"
+                id="detailDescription"
+            >
+                Premium quality product from
+                Raghav Value Mart.
+            </p>
+
+
+            <!-- FEATURES -->
+
+            <div
+                class="detail-features"
+                id="detailFeatures"
+            >
+
+                <div>
+
+                    <i class="fas fa-truck"></i>
+
+                    <span>
+                        Fast Delivery
+                    </span>
+
+                </div>
+
+
+                <div>
+
+                    <i class="fas fa-shield-halved"></i>
+
+                    <span>
+                        Secure Payment
+                    </span>
+
+                </div>
+
+
+                <div>
+
+                    <i class="fas fa-rotate-left"></i>
+
+                    <span>
+                        Easy Returns
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- VARIANTS -->
+
+            <div
+                class="product-variants"
+                id="productVariants"
+            >
+
+                <div class="variant-group">
+
+                    <strong>
+                        Quantity
+                    </strong>
+
+                    <div class="quantity-control">
+
+                        <button
+                            id="quantityMinus"
+                            type="button"
+                        >
+                            −
+                        </button>
+
+                        <input
+                            id="productQuantity"
+                            type="number"
+                            value="1"
+                            min="1"
+                            max="20"
+                        >
+
+                        <button
+                            id="quantityPlus"
+                            type="button"
+                        >
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ACTIONS -->
+
+            <div class="detail-actions">
+
+                <button
+                    class="detail-add-cart"
+                    id="detailAddCart"
+                >
+
+                    <i class="fas fa-shopping-bag"></i>
+
+                    Add To Cart
+
+                </button>
+
+
+                <button
+                    class="detail-buy-now"
+                    id="detailBuyNow"
+                >
+
+                    Buy Now
+
+                    <i class="fas fa-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+
+            <!-- PRODUCT INFO -->
+
+            <div class="detail-info-box">
+
+                <div>
+
+                    <i class="fas fa-box"></i>
+
+                    <span>
+                        Genuine Product
+                    </span>
+
+                </div>
+
+
+                <div>
+
+                    <i class="fas fa-lock"></i>
+
+                    <span>
+                        100% Secure Checkout
+                    </span>
+
+                </div>
+
+
+                <div>
+
+                    <i class="fas fa-headset"></i>
+
+                    <span>
+                        Customer Support
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     DESCRIPTION / REVIEWS
+===================================================== -->
+
+<section class="product-extra-section">
+
+    <div class="product-extra-container">
+
+
+        <div class="product-tabs">
+
+            <button
+                class="product-tab active"
+                data-tab="description"
+            >
+                Description
+            </button>
+
+            <button
+                class="product-tab"
+                data-tab="reviews"
+            >
+                Reviews
+            </button>
+
+            <button
+                class="product-tab"
+                data-tab="shipping"
+            >
+                Shipping
+            </button>
+
+        </div>
+
+
+        <div
+            class="product-tab-content active"
+            id="descriptionTab"
+        >
+
+            <h2>
+                Product Description
+            </h2>
+
+            <p id="fullDescription">
+
+                Experience quality and value with
+                Raghav Value Mart. Every product is
+                selected to provide customers with
+                reliable quality at competitive prices.
+
+            </p>
+
+        </div>
+
+
+        <div
+            class="product-tab-content"
+            id="reviewsTab"
+        >
+
+            <h2>
+                Customer Reviews
+            </h2>
+
+            <div class="review-summary">
+
+                <strong id="reviewAverage">
+                    4.8
+                </strong>
+
+                <div>
+
+                    <div class="detail-stars">
+
+                        ★★★★★
+
+                    </div>
+
+                    <span>
+                        Based on verified reviews
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div id="reviewList">
+
+                <div class="customer-review">
+
+                    <strong>
+                        Verified Customer
+                    </strong>
+
+                    <span>
+                        ★★★★★
+                    </span>
+
+                    <p>
+                        Great product and fast delivery.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div
+            class="product-tab-content"
+            id="shippingTab"
+        >
+
+            <h2>
+                Delivery Information
+            </h2>
+
+            <p>
+                Orders are processed quickly and
+                dispatched after successful checkout.
+                Delivery time may vary depending on
+                customer location.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     RELATED PRODUCTS
+===================================================== -->
+
+<section class="related-products-section">
+
+    <div class="related-container">
+
+        <div class="section-heading">
+
+            <div>
+
+                <span>
+                    YOU MAY ALSO LIKE
+                </span>
+
+                <h2>
+                    Related Products
+                </h2>
+
+            </div>
+
+        </div>
+
+
+        <div
+            class="related-products-grid"
+            id="relatedProductsGrid"
+        ></div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer id="footer">
+
+    <div class="footer-inner">
+
+        <strong>
+            RAGHAV VALUE MART
+        </strong>
+
+        <span>
+            © 2026 All Rights Reserved.
+        </span>
+
+    </div>
+
+</footer>
+
+
+<!-- =====================================================
+     SCRIPTS
+===================================================== -->
+
+<script src="assets/js/products.js"></script>
+
+<script src="assets/js/cart.js"></script>
+
+<script src="assets/js/product.js"></script>
+
+<script src="assets/js/demo-polish.js"></script>
+
+
+</body>
+
+</html>
